@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+yfinance
+matplotlib
+seaborn
+scikit-learn
+openai   # optional; only if you want LLM summaries
+python-dotenv
+
